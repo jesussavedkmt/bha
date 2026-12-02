@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "The Witness KMT × BHA World",
+  "short_name": "Witness + BHA",
+  "description": "A Christ-centred workspace for Bible study, ministry content, prayer, discipleship and BHA creative development.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101010",
+  "theme_color": "#111111",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
